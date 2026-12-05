@@ -57,6 +57,8 @@ insert slider
 
   In summary, IPÊ’s model of community-based restoration of the Atlantic rainforest in Pontal do Paranapanema has had very positive results, something I have now observed both in person in the field, and through remote sensing and coding practices. This implies that ecological restoration is not a hopeless effort in the face of industrialization, land degradation, and climate change. This region has gone from one of the most biodiverse in the world, to barren cattlelands (Passos 2004), and now, we are seeing its return to its former state of a healthy ecosystem. If similar community-based efforts were applied to different regions of the world and properly accounted for the specific socio-economic state of a region, perhaps we can see a similar recovery of diverse ecosystems across the globe.
 
+### [GitHub Repository with Detailed Code](https://github.com/Haydensimm13/earth-analytics-final-project)
+
 ### <ins>References</ins>
  
 * AppEEARS Team. 2026. Application for Extracting and Exploring Analysis Ready Samples (AppEEARS). Version [3.137]. NASA EOSDIS Land Processes Distributed Active Archive Center (LP DAAC), USGS/Earth Resources Observation and Science (EROS) Center, Sioux Falls, South Dakota, USA. Accessed November 18, 2026. https://appeears.earthdatacloud.nasa.gov.
