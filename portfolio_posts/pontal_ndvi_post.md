@@ -24,7 +24,7 @@ In order to highlight changes in vegetation to see how restoration is progressin
 
 #### Slider Map
 
-insert slider
+<embed type="text/html" src="/portfolio_posts/pontal_ndvi_plots/pontal_ndvi_slider_map_fullres.html" width="800" height="800">
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This slider map displays the median dry-season NDVI values of each respective year from 2000-2026 in order to get a clear visual evolution of how the vegetation cover of this region has evolved with restoration efforts. From this map, there is a clear development of rainforest patches and connecting corridors, particularly around the Paraná river and the largest portion of preserved Atlantic Rainforest, Morro do Diabo State Park. We can see a clear expansion and darkening of these rainforest patches and corridors, as well as a more consistent greening of the region over time, indicating that restoration efforts have been successful, and much of the degradation has halted. Additionally, the impact of broader climate trends, such as the documented 2010-2011 and 2021 severe droughts in this area (CPTEC/INPE 2010; Freitas et al. 2023) and the more recent impacts of 2026’s Super El Niño (NOAA Climate Prediction Center 2026), are very clear. There is a notable decline in NDVI from 2010-2011 and 2021 that is shown by more white coloring and light green, while the most recent years from 2024-2026 are much darker overall, highlighting the impact of both climate and restoration efforts in this region.
 
