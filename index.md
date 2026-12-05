@@ -24,6 +24,8 @@ Besides my education and research, I like to rock climb, surf, snowboard, and do
 
 ### Projects
 
+[Final Project: Examining the Restoration of the Atlantic Rainforest in Pontal do Paranapanema, São Paulo, Brazil](portfolio_posts/pontal_ndvi_post.md)
+
 [Interactive Map of Picinguaba, São Paulo, Brazil](./interactivemap.md)  
 
 [San Diego Climate Trends](./portfolio_posts/sandiego_climate_trend.md)
