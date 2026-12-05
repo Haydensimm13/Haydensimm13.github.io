@@ -1,6 +1,7 @@
 ## Examining the Restoration of the Atlantic Rainforest in Pontal do Paranapanema, São Paulo, Brazil
 
-put image of rainforest here
+![Morro do Diabo State Park](portfolio_posts/IMG_4294.jpeg "Morro do Diabo State Park")
+*View of preserved Atlantic Rainforest from the top of Morro do Diabo State Park, São Paulo (Captured by Hayden Simmons)
 
 ### <ins>Introduction</ins>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This project seeks to examine the progression of rainforest restoration in Pontal do Paranapanema, São Paulo, led by the Instituto de Pesquisas Ecológicas (IPÊ) since 2002 (IPÊ 2023; Piccin 2017). In May 2026, I had the privilege of visiting this region to conduct research and participate in these restoration efforts alongside IPÊ. After getting hands-on experience in the field and getting to learn about the history of restoration in this region, I’ve used remotely sensed NDVI data and coding techniques to show how these efforts have progressed over time. This research can be used as an indicator of success for IPÊ's work in the Pontal region, and could be used to encourage similar restoration work in other degraded ecosystems around the world.
