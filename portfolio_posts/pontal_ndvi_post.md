@@ -15,7 +15,7 @@
 ### <ins>Methods</ins>
 
 #### Study Area
-<embed type="text/html" src="/portfolio_posts/Carrasco_Fig1_HTML.webp" width="600" height="600">
+![Map of Pontal do Paranapanema vegetation types](/portfolio_posts/Carrasco_Fig1_HTML.webp)
 
 *Map of Pontal do Paranapanema, São Paulo, Brazil, showing distribution of vegetation type and regional biomes. Reproduced from Carrasco et al. 2020.*
 
