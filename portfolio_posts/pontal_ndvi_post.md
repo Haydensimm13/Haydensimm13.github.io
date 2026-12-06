@@ -56,7 +56,8 @@ In order to highlight changes in vegetation to see how restoration is progressin
 
 ![OLS trend line of dry-season NDVI](/portfolio_posts/pontal_ndvi_plots/pontal_ndvi_trend.jpeg)
 
-*OLS linear trend in mean dry-season NDVI during the restoration period (2002–2026). The near-flat slope shows no significant regional trend. NDVI data collected from MODIS MOD13Q1, at 250m resolution (Didan 2021).*
+
+*OLS linear Trend in mean dry-season NDVI during the restoration period (2002–2026). The near-flat slope shows no significant regional trend. NDVI data collected from MODIS MOD13Q1, at 250m resolution (Didan 2021).*
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This plot displays an OLS trend line fit to the mean NDVI values of each year during the period of restoration from 2002-2026. Similar to the line plot, this plot does not indicate any clear impact of restoration on this region's NDVI, as the trend line is almost entirely flat. Because of this, we cannot make any statistically significant claims about how successful restoration has been based on this line plot. This again does not mean that there has been no impact, instead it reveals the flaws of using an OLS model for this type of environmental research. The OLS model treats variations caused by outside influences like temperature and precipitation as random noise, and thus it can't separate the impacts of restoration from the influence of climate. Therefore, the flat trend line indicates restoration impacts being overshadowed by climatic influences, rather than no impact at all.
 
