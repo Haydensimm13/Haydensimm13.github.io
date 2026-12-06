@@ -1,7 +1,8 @@
 ## Examining the Restoration of the Atlantic Rainforest in Pontal do Paranapanema, São Paulo, Brazil
 
 ![Morro do Diabo State Park](/portfolio_posts/IMG_4294.jpeg "Morro do Diabo State Park")
-*View of preserved Atlantic Rainforest from the top of Morro do Diabo State Park, São Paulo (Captured by Hayden Simmons)*
+
+*View of preserved Atlantic Rainforest from the top of Morro do Diabo State Park, São Paulo (Captured by Hayden Simmons).*
 
 ### <ins>Introduction</ins>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This project seeks to examine the progression of rainforest restoration in Pontal do Paranapanema, São Paulo, led by the Instituto de Pesquisas Ecológicas (IPÊ) since 2002 (IPÊ 2023; Piccin 2017). In May 2026, I had the privilege of visiting this region to conduct research and participate in these restoration efforts alongside IPÊ. After getting hands-on experience in the field and getting to learn about the history of restoration in this region, I’ve used remotely sensed NDVI data and coding techniques to show how these efforts have progressed over time. This research can be used as an indicator of success for IPÊ's work in the Pontal region, and could be used to encourage similar restoration work in other degraded ecosystems around the world.
@@ -15,7 +16,8 @@
 
 #### Study Area
 <embed type="text/html" src="/portfolio_posts/Carrasco_Fig1_HTML.webp" width="800" height="800">
-*Map of Pontal do Paranapanema, São Paulo, Brazil, showing distribution of vegetation type and regional biomes. Adapted from Carrasco et al. 2020.*
+
+*Map of Pontal do Paranapanema, São Paulo, Brazil, showing distribution of vegetation type and regional biomes. Reproduced from Carrasco et al. 2020.*
 
 #### Data Acquisition
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The data used for this analysis were acquired by the MODIS Terra NDVI satellite (MOD13Q1 v6.1) at the 250m resolution. Images were acquired for each year's dry season (July-September) spanning from 2000-2026, and was accessed using the NASA AppEEARS website. A site map of the study area was created using coordinates gathered from a custom polygon made in geojson.io, and the basemap selected came from ESRI’s satellite imagery.
@@ -29,6 +31,7 @@ In order to highlight changes in vegetation to see how restoration is progressin
 #### Slider Map
 
 <embed type="text/html" src="/portfolio_posts/pontal_ndvi_plots/pontal_ndvi_slider_map_fullres.html" width="800" height="800">
+
 *Median dry-season (July–September) NDVI in from 2000 to 2026. Use the slider to view change over time, with darker green indicating denser vegetation. NDVI data collected from MODIS MOD13Q1, at 250m resolution (Didan 2021), Basemap from Esri Satellite Imagery (Eri n.d).*
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This slider map displays the median dry-season NDVI values of each respective year from 2000-2026 in order to get a clear visual evolution of how the vegetation cover of this region has evolved with restoration efforts. From this map, there is a clear development of rainforest patches and connecting corridors, particularly around the Paraná river and the largest portion of preserved Atlantic Rainforest, Morro do Diabo State Park. We can see a clear expansion and darkening of these rainforest patches and corridors, as well as a more consistent greening of the region over time, indicating that restoration efforts have been successful, and much of the degradation has halted. Additionally, the impact of broader climate trends, such as the documented 2010-2011 and 2021 severe droughts in this area (CPTEC/INPE 2010; Freitas et al. 2023) and the more recent impacts of 2026’s Super El Niño (NOAA Climate Prediction Center 2026), are very clear. There is a notable decline in NDVI from 2010-2011 and 2021 that is shown by more white coloring and light green, while the most recent years from 2024-2026 are much darker overall, highlighting the impact of both climate and restoration efforts in this region.
@@ -36,6 +39,7 @@ In order to highlight changes in vegetation to see how restoration is progressin
 #### Difference Map
 
 <embed type="text/html" src="/portfolio_posts/pontal_ndvi_plots/pontal_ndvi_difference_map.html" width="800" height="800">
+
 *Change in mean dry-season NDVI between the pre-restoration (2000–2001) and most recent years (2025–2026). Green indicates an increase in vegetation, while pink indicates a decrease in vegetation. NDVI data collected from MODIS MOD13Q1, at 250m resolution (Didan 2021), Basemap from Esri satellite imagery (Esri n.d).*
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This map reveals the difference between mean NDVI values before restoration (2000-2001) and after years of restoration (2025-2026), with pink indicating a decline and green indicating an increase in vegetation. This reveals a similar trend to the slider map, as there are significant portions of dark green indicating dense rainforest patches with visible corridors between them, with the majority of this again being focused around the river and the state park. We also see a significant amount of dark green covering the region further North of the state park, highlighting how far spread these restoration efforts have become across this region, and thus the success of IPÊ’s project. While there is definitely more green than pink across the map, there are still notable patches of vegetative decline. These are likely cattle pastures that were more vegetated during the pre-restoration era that became less vegetated over time, rather than pieces of rainforest that were degraded, as lots of local efforts in this area have been dedicated to stopping the conversion to cattle pastures since IPÊ began its work. Additionally, the river itself appears to have a significant vegetative decline, which is most likely due to the satellite picking up on algae blooms, sediment transport, or difference in flooding between the two time periods, and is not indicative of broader NDVI trends in this area.
@@ -43,6 +47,7 @@ In order to highlight changes in vegetation to see how restoration is progressin
 #### Line Plot
 
 <embed type="text/html" src="/portfolio_posts/pontal_ndvi_plots/pontal_mean_ndvi_line_plot.html" width="800" height="800">
+
 *Mean dry-season NDVI across Pontal do Paranapanema from 2000 to 2026. The dashed line marks the start of IPÊ's Corridors of Life restoration project in 2002 (IPÊ 2023). NDVI data collected from MODIS MOD13Q1, at 250m resolution (Didan 2021).*
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This line plot displays the mean NDVI values of each year from 2000-2026, with the start of restoration efforts in 2002 being marked by the dashed line. This plot does not have a clear consistent pattern, as there are significant dips and peaks that do not indicate any overall impact of restoration efforts for this region. The only suggestion I would make based of this plot in terms of the restoration work is that starting with an increase in 2024, NDVI values have been at their highest levels consistently, which could indicate that restoration efforts have established a higher baseline NDVI in this region, though the influence of broader climatic trends must be considered as well. In fact, this line plot demonstrates the impacts of climate on NDVI values extremely well, and align with the findings of the slider map, as we see large dips during the known 2010-2011 and 2021 droughts (CPTEC/INPE 2010; Freitas et al. 2023), and significant peaks during this last season as we have been experiencing a Super El Nino (NOAA Climate Prediction Center 2026). This does not indicate that restoration has not had an impact in this region, rather, the 250m data resolution from the MODIS satellite is likely to coarse to pick up on the impacts of the corridors and patches, since they are fairly small compared to the entire study area. This indicates the effects of climate in the area are overshadowing the impacts of restoration on regional NDVI.
@@ -50,6 +55,7 @@ In order to highlight changes in vegetation to see how restoration is progressin
 #### OLS Trend Line
 
 ![OLS trend line of dry-season NDVI](/portfolio_posts/pontal_ndvi_plots/pontal_ndvi_trend.jpeg)
+
 *OLS linear trend in mean dry-season NDVI during the restoration period (2002–2026). The near-flat slope shows no significant regional trend. NDVI data collected from MODIS MOD13Q1, at 250m resolution (Didan 2021).*
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This plot displays an OLS trend line fit to the mean NDVI values of each year during the period of restoration from 2002-2026. Similar to the line plot, this plot does not indicate any clear impact of restoration on this region's NDVI, as the trend line is almost entirely flat. Because of this, we cannot make any statistically significant claims about how successful restoration has been based on this line plot. This again does not mean that there has been no impact, instead it reveals the flaws of using an OLS model for this type of environmental research. The OLS model treats variations caused by outside influences like temperature and precipitation as random noise, and thus it can't separate the impacts of restoration from the influence of climate. Therefore, the flat trend line indicates restoration impacts being overshadowed by climatic influences, rather than no impact at all.
